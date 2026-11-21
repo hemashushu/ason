@@ -97,7 +97,7 @@ Here is an example ASON document:
 
 ## 2 Improvements over JSON
 
-JSON has a simple syntax and has been around for decades, but it struggles to meet many modern needs. Several JSON variants have emerged to address its limitations, such as JSONC (which adds comments) and JSON5 (which allows trailing commas and unquoted object keys). However, these variants still cannot represent data accurately, because they inherit JSON's limited type system, which lacks fine-grained numeric types and domain-specific data types. ASON builds on JSON with the following improvements:
+ASON is inspired by JSON, which has been around for decades thanks to its simple syntax but struggles to meet many modern needs. Several JSON variants have emerged to address its limitations, such as JSONC (which adds comments) and JSON5 (which allows trailing commas and unquoted object keys). However, these variants still cannot represent data accurately, because they inherit JSON's limited type system, which lacks fine-grained numeric types and domain-specific data types. ASON goes further with the following improvements:
 
 - **Explicit Numeric Types:** ASON numbers can be explicitly typed (e.g., `u8`, `i32`, `f32`, `f64`), which makes data representation more precise and rigorous. Integers can also be written in hexadecimal, octal, and binary.
 - **More Primitive Data Types:** ASON adds `Char`, `DateTime`, and hexadecimal byte data types for representing common kinds of data.
