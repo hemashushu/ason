@@ -109,7 +109,9 @@ ASON is inspired by JSON, which has been around for decades thanks to its simple
 
 In addition to the text format, ASON has a binary counterpart called [ASONB (ASON Binary)](https://github.com/hemashushu/asonb). ASONB supports streaming, appendable root multi-chunk Strings, Byte Data, and Lists, and memory-mapped access.
 
-ASON is designed to resemble JSON, so JSON users can learn and adopt it easily. Although ASON is not compatible with JSON, converting between the two is straightforward. ASON is also simple to parse, which makes it easy to implement in other languages and helps ensure its longevity as software ecosystems evolve.
+ASON is designed to resemble JSON, so JSON users can learn and adopt it easily. For the same reason, AI agents can typically read and write ASON accurately with minimal prompting, or simply by inferring a document's schema from an ASON snippet.
+
+Although ASON is not compatible with JSON, converting between the two is straightforward. ASON is also simple to parse, which makes it easy to implement in other languages and helps ensure its longevity as software ecosystems evolve.
 
 If you need a tool to convert between ASON and JSON, see [ASON Converter](https://github.com/hemashushu/ason-converter).
 
@@ -133,7 +135,7 @@ or add the following to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-ason = "4.0.0"  # Use the latest version of the ASON crate
+ason = "4.1.1"  # Use the latest version of the ASON crate
 serde = { version = "1", features = ["derive"] }
 ```
 
